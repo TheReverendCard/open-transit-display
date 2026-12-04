@@ -1,16 +1,16 @@
 {
   "schema": "otd-stop-schedule-index-v1",
   "source": "GTFS_STATIC",
-  "static_feed_sha256": "157ecf937f445b65867d00f747cc5cedfb8998230339edc0034c400bf8a16ecb",
+  "static_feed_sha256": "b5de9d57bd06bea8ca62bbca17a3ef4d6c23f444f77bcc352bdc9e2916ff9db3",
   "covered_dates": [
-    "2026-12-04",
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
   ],
   "max_entries": 160,
   "files": [
@@ -331,13 +331,13 @@
     {
       "stop_id": "11000225",
       "route": "4",
-      "entries": 196,
+      "entries": 182,
       "reason": "device_capacity_exceeded"
     },
     {
       "stop_id": "11000227",
       "route": "4",
-      "entries": 196,
+      "entries": 182,
       "reason": "device_capacity_exceeded"
     }
   ],

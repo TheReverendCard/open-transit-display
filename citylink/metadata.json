@@ -1,27 +1,23 @@
 {
   "provider": "citylink",
-  "fetched_at": "2026-12-03T16:03:17.382179+00:00",
-  "sha256": "157ecf937f445b65867d00f747cc5cedfb8998230339edc0034c400bf8a16ecb",
-  "bytes": 219415,
+  "fetched_at": "2026-12-04T21:36:25.448343+00:00",
+  "sha256": "b5de9d57bd06bea8ca62bbca17a3ef4d6c23f444f77bcc352bdc9e2916ff9db3",
+  "bytes": 205912,
   "tables": {
     "ok": true,
     "routes.txt": 9,
     "stops.txt": 268,
-    "trips.txt": 820,
-    "stop_times.txt": 28917
+    "trips.txt": 768,
+    "stop_times.txt": 27098
   },
   "attribution": "Derived from CityLink / Ride Guide date-specific published timetables; not an official agency GTFS feed",
   "service_windows": {
     "timezone": "Pacific/Auckland",
-    "covered_from": 1796295600,
-    "covered_until": 1796986800,
+    "covered_from": 1796382000,
+    "covered_until": 1797073200,
     "lead_seconds": 900,
     "late_grace_seconds": 1800,
     "intervals": [
-      [
-        1796230200,
-        1796279100
-      ],
       [
         1796316600,
         1796365500
@@ -49,6 +45,10 @@
       [
         1796921400,
         1796970300
+      ],
+      [
+        1797011100,
+        1797050340
       ]
     ]
   },
