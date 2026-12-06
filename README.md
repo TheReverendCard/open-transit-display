@@ -94,6 +94,8 @@ Accuracy should be reported by prediction horizon (for example 0-2, 2-5, 5-10, 1
 
 If a challenger model is only marginally different from the agency estimate, the project should prefer the agency estimate for live operation and preserve our own learned timing mainly as a local/offline fallback.
 
+_If you’d like to support my work: [Patreon](https://www.patreon.com/cw/u96425721) · [Buy Me a Coffee](https://buymeacoffee.com/jessecard)._
+
 ## Licensing
 
 This repository is licensed under the GNU General Public License v3.0. Hardware documentation may later use an appropriate open-hardware licence once the reference PCB and enclosure exist.
