@@ -1,6 +1,6 @@
 {
   "provider": "auckland",
-  "fetched_at": "2026-12-05T21:26:17.062815+00:00",
+  "fetched_at": "2026-12-06T21:26:30.646162+00:00",
   "sha256": "9d066e3b85ec429a1cfcf826ae4f1bdee1e02651f0b862f4e001f826ef8bc936",
   "bytes": 25509984,
   "tables": {
@@ -16,13 +16,13 @@
   "attribution": "Auckland Transport",
   "service_windows": {
     "timezone": "Pacific/Auckland",
-    "covered_from": 1796468400,
-    "covered_until": 1797332400,
+    "covered_from": 1796554800,
+    "covered_until": 1797418800,
     "lead_seconds": 900,
     "late_grace_seconds": 1800,
     "intervals": [
       [
-        1796397300,
+        1796483700,
         1796561760
       ],
       [
@@ -52,6 +52,10 @@
       [
         1797261300,
         1797339360
+      ],
+      [
+        1797347700,
+        1797425760
       ]
     ]
   },
