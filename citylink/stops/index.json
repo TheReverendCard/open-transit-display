@@ -1,16 +1,16 @@
 {
   "schema": "otd-stop-schedule-index-v1",
   "source": "GTFS_STATIC",
-  "static_feed_sha256": "23c1327843cf8eb2ed86acac78cb8fc7ea1ab56c571ccd0d0a8c638372231809",
+  "static_feed_sha256": "60beb33cb091a16840e81168a6c6c7a35b6e47612cfe10050daa448869cd5a15",
   "covered_dates": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "max_entries": 160,
   "files": [
