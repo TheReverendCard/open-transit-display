@@ -1,12 +1,12 @@
 {
   "provider": "metro",
-  "fetched_at": "2026-12-16T06:44:42.385914+00:00",
-  "sha256": "3d7bd25eaa43eeec8576833f40f5f12120089e80ac3c009f043c735aac7f3211",
-  "bytes": 6746161,
+  "fetched_at": "2026-12-16T21:53:15.192188+00:00",
+  "sha256": "8307a53d4af9275482b9fd5b4fb9ca87e05f24093c1e536cddfb2b10aedcf6e5",
+  "bytes": 6747603,
   "tables": {
     "ok": true,
     "key_slot": "primary",
-    "bytes": 6746161,
+    "bytes": 6747603,
     "agency.txt": 1,
     "routes.txt": 60,
     "stop_times.txt": 499323,
@@ -16,15 +16,11 @@
   "attribution": "Environment Canterbury, CC BY 4.0",
   "service_windows": {
     "timezone": "Pacific/Auckland",
-    "covered_from": 1797332400,
-    "covered_until": 1798196400,
+    "covered_from": 1797418800,
+    "covered_until": 1798282800,
     "lead_seconds": 900,
     "late_grace_seconds": 1800,
     "intervals": [
-      [
-        1797263580,
-        1797336900
-      ],
       [
         1797349980,
         1797423300
@@ -64,6 +60,10 @@
       [
         1798130340,
         1798198620
+      ],
+      [
+        1798215300,
+        1798287480
       ]
     ]
   },
