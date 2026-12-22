@@ -1,8 +1,8 @@
 {
   "provider": "citylink",
-  "fetched_at": "2026-12-22T18:47:56.263189+00:00",
-  "sha256": "3c2a496b1a13bd5baadd63bf06cce1d565bab698a63a62f5936634d2d20cb9f0",
-  "bytes": 162809,
+  "fetched_at": "2026-12-22T20:00:54.852219+00:00",
+  "sha256": "a97058ebd568b336dd37a1a840ab859f44af70d6c097c8f6fb9446daa0ff10e3",
+  "bytes": 162807,
   "tables": {
     "ok": true,
     "routes.txt": 9,
