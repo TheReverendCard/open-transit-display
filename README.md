@@ -67,6 +67,8 @@ The repository starts by collecting and preserving short-run observations as Git
 
 ## Prototype path
 
+The [unified node firmware plan](docs/unified-node-firmware.md) tracks the receiver/gateway coordinator, stop-to-stop forwarding, solar power policy and bench milestones.  The hardware configurations below can share the same firmware as those duties are implemented.
+
 1. **Shop-window reference unit**: 7.5-inch-class black-and-white e-paper, ESP32-class controller, USB-C/mains, Wi-Fi, cached live data, weekly historical fallback, and local static timetable.
 2. **Solar Wi-Fi unit**: battery/solar power telemetry and timetable-aware sleeping.
 3. **LoRa leaf unit**: receives compact updates from nearby gateways while retaining all local fallbacks.
@@ -91,6 +93,8 @@ The project will compare the provider ETA with simple, interpretable alternative
 Accuracy should be reported by prediction horizon (for example 0-2, 2-5, 5-10, 10-20 and 20+ minutes), because the best method may differ depending on how far away the vehicle is.
 
 If a challenger model is only marginally different from the agency estimate, the project should prefer the agency estimate for live operation and preserve our own learned timing mainly as a local/offline fallback.
+
+_If you’d like to support my work: [Patreon](https://www.patreon.com/cw/u96425721) · [Buy Me a Coffee](https://buymeacoffee.com/jessecard)._
 
 ## Licensing
 
