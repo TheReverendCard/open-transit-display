@@ -1,6 +1,6 @@
 {
   "provider": "metlink",
-  "fetched_at": "2026-12-31T20:39:05.100564+00:00",
+  "fetched_at": "2027-01-01T20:58:19.828454+00:00",
   "sha256": "ab3f560f0010693040d3e597f2f8825f765450703ec15d0bd0c7c3ef6d9b48ea",
   "bytes": 8556642,
   "tables": {
@@ -16,13 +16,13 @@
   "attribution": "Greater Wellington Regional Council / Metlink",
   "service_windows": {
     "timezone": "Pacific/Auckland",
-    "covered_from": 1798714800,
-    "covered_until": 1799578800,
+    "covered_from": 1798801200,
+    "covered_until": 1799665200,
     "lead_seconds": 900,
     "late_grace_seconds": 1800,
     "intervals": [
       [
-        1798645080,
+        1798713900,
         1798977480
       ],
       [
@@ -44,6 +44,10 @@
       [
         1799334900,
         1799582220
+      ],
+      [
+        1799594100,
+        1799669640
       ]
     ]
   },
